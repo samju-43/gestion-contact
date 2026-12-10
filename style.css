@@ -1,0 +1,118 @@
+
+/* Réinitialisation */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corps de la page */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(135deg, #101827, #1e293b);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    padding: 20px;
+}
+
+/* Titre */
+h1 {
+    font-size: 36px;
+    margin-bottom: 30px;
+    color: #ffffff;
+    letter-spacing: 1px;
+}
+
+h1::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #8b5cf6;
+    margin: 12px auto 0;
+    border-radius: 10px;
+}
+
+/* Formulaire */
+form {
+    background: #ffffff;
+    padding: 35px;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Champs de saisie */
+input {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 10px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+    color: #1e293b;
+}
+
+input:focus {
+    border-color: #8b5cf6;
+    box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+/* Boutons */
+button {
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #8b5cf6;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7c3aed;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(139, 92, 246, 0.3);
+}
+
+/* Deuxième bouton : supprimer */
+button:nth-of-type(2) {
+    background: #ef4444;
+}
+
+button:nth-of-type(2):hover {
+    background: #dc2626;
+}
+
+/* Texte de la liste */
+p {
+    margin-top: 25px;
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/* Adaptation mobile */
+@media (max-width: 480px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    form {
+        padding: 25px;
+    }
+}
